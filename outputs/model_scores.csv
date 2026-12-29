@@ -1,0 +1,4 @@
+model,precision,recall,f1
+Baseline (same as today),0.673,0.672,0.672
+Logistic Regression,0.513,0.913,0.657
+Random Forest,0.564,0.857,0.68
